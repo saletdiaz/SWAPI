@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SWAPI</string>
+
+    <!--AppScaffold-->
+    <string name="btn_volver">Volver</string>
+
+    <string name="lbl_name">Name: %1$s</string>
+
+    <!--CaracteristicsPlanetScreen-->
+    <string name="planet_not_found">Planet not found</string>
+
+
+</resources>
